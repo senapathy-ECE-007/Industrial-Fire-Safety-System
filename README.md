@@ -3,7 +3,7 @@
 > L&T EduTech | Microcontroller Based Industrial Applications
 
 ## 🎥 Demo Video
-[![Watch Demo](https://drive.google.com/file/d/1AcFpE-s0fqtWBeDgh0sCAGBoVyr7Qdhv/view))
+[[Watch Demo](https://drive.google.com/file/d/1AcFpE-s0fqtWBeDgh0sCAGBoVyr7Qdhv/view))
 
 ---
 
